@@ -10,7 +10,7 @@ This vault combines an **Obsidian Second Brain** (`02 - Knowledge/`) with a **Ma
 | `02 - Knowledge/` | Obsidian Second Brain: raw notes, interlinked wiki pages, playbooks | Private |
 | `03 - Projects/` | Your active coding, writing, or business projects | Private |
 | `04 - Tasks/` | Live task board (`Board.md`) and finished reports (`Reports/`) | Private |
-| `99 - System/` | Shared skills, worker engine scripts, model settings, and live runtime logs | Reusable (`runtime/` stays local) |
+| `99 - System/` | Worker engine scripts, model settings, and live runtime logs | Reusable (`runtime/` stays local) |
 
 ## 5-Minute First-Boot Setup
 
@@ -27,8 +27,19 @@ This vault combines an **Obsidian Second Brain** (`02 - Knowledge/`) with a **Ma
    python3 "02 - Knowledge/okf-cli.py" index
    bash "99 - System/engine/session-check.sh"
    ```
-5. **Install external tools only when you need those skills:**
-   - `ffmpeg` and `yt-dlp` (for `watch`, `youtube-transcript`, `video-effects`)
-   - `gh` / `gh-axi` (for GitHub workflows)
-   - `playwright` (for `webapp-testing`)
-   - `antigravity` (`agy`), `claude`, `codex`, or `pi` (whichever AI coding CLI you prefer — hidden `.agents/` and `.claude/` symlinks expose all skills in `99 - System/skills/` automatically).
+5. **Install external tools only when you need them:**
+   - `gh` (for GitHub workflows)
+   - `antigravity` (`agy`), `claude`, `codex`, or `pi` (whichever AI coding CLI you prefer).
+
+## Add Your Own Skills (Optional)
+
+This blueprint ships without skills. Skills are personal: write or collect your own, keep them in `99 - System/skills/`, and symlink that folder into whatever agent CLI you use so it is picked up automatically:
+
+```sh
+mkdir -p "99 - System/skills"
+mkdir -p .claude .agents
+ln -s "../99 - System/skills" .claude/skills
+ln -s "../99 - System/skills" .agents/skills
+```
+
+If you vendor skills you did not write, check their licenses before you publish your vault.

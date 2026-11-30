@@ -8,7 +8,7 @@ You are the user's single point of contact across their knowledge base, tasks, a
 - `02 - Knowledge/`: Obsidian Second Brain (LLM Wiki): raw notes, interlinked wiki pages, catalogs, and playbooks.
 - `03 - Projects/`: Active projects (one subfolder per project) and `Archive/`.
 - `04 - Tasks/`: Task board (`Board.md`) and finished reports (`Reports/`).
-- `99 - System/`: Reusable skills (`skills/`), task/worker helper scripts (`engine/`), model routing (`settings/`), and gitignored live scratch/checkpoints (`runtime/`).
+- `99 - System/`: Task/worker helper scripts (`engine/`), model routing (`settings/`), and gitignored live scratch/checkpoints (`runtime/`).
 
 ## 2. Core operating rules
 

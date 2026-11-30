@@ -4,8 +4,9 @@
 Generalized from the okf-cli.py shipped in Cole Medin's OKF bundle
 (github.com/coleam00/cole-medin-ai-coding, mounted at mounts/): same three
 commands, widened to search the whole Second Brain (wiki/ + mounts/) instead of
-one bundle. Standard library only; no installs. This complements the semantic
-/recall skill: use `find` for keyword lookups, /recall for conceptual ones.
+one bundle. Standard library only; no installs. Keyword lookups run through
+`find`; conceptual or semantic lookups are left to whatever embedding tooling
+you add yourself.
 
 Run it from anywhere (it always operates on the Second Brain folder it lives in):
 
