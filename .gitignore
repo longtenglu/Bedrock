@@ -1,0 +1,29 @@
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+**/Private/
+
+# Live runtime state & logs
+99 - System/runtime/*
+!99 - System/runtime/.gitkeep
+*.log
+*.lock
+
+# Obsidian local workspace & caches
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/bookmarks.json
+.obsidian/plugins/
+
+# OS & tool build artifacts
+.DS_Store
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.db
+*.sqlite*

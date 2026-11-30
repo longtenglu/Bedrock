@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "when": "Planning, architecture, complex coding, or multi-step investigations.",
+      "use": {
+        "harness": "agy",
+        "model": "gemini-4-hydrogen-high",
+        "effort": "high"
+      }
+    },
+    {
+      "when": "Straightforward edits, summaries, formatting, or quick file checks.",
+      "use": {
+        "harness": "agy",
+        "model": "gemini-3.8-flash-high",
+        "effort": "high"
+      }
+    }
+  ],
+  "default": {
+    "harness": "agy",
+    "model": "gemini-4-hydrogen-high",
+    "effort": "high"
+  }
+}

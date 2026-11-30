@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash \"99 - System/engine/session-check.sh\")",
+      "Bash(python3 \"02 - Knowledge/okf-cli.py\" *)"
+    ]
+  }
+}
